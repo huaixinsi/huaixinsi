@@ -5,7 +5,7 @@
 * 🌱 Currently learning **Java, Python, Spring Boot, and Machine Learning**
 * 🔭 Interested in **Backend Development, Distributed Systems, and AI Applications**
 * 🚀 Always building projects and exploring new technologies
-* 📫 Reach me: [your_email@example.com](mailto:your_email@example.com)
+* 📫 Reach me: [your_email@example.com](2798254089@qq.com)
 
 ### 🛠 Tech Stack
 
