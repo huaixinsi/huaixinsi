@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there 👋 I'm Huaixinsi
 
-<!--
-**huaixinsi/huaixinsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate about Software Development and AI.
 
-Here are some ideas to get you started:
+* 🌱 Currently learning **Java, Python, Spring Boot, and Machine Learning**
+* 🔭 Interested in **Backend Development, Distributed Systems, and AI Applications**
+* 🚀 Always building projects and exploring new technologies
+* 📫 Reach me: [your_email@example.com](mailto:your_email@example.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+
+* **Languages:** Java · Python · C++ · JavaScript
+* **Frameworks:** Spring Boot · Vue · Flask
+* **Database:** MySQL · Redis
+* **Tools:** Git · Docker · Linux · IntelliJ IDEA
+
+### 📊 GitHub Stats
+
+> Keep learning. Keep building. 🚀
